@@ -1,0 +1,11 @@
+# Archives and large backups
+*.rar
+*.zip
+*.tar.gz
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
